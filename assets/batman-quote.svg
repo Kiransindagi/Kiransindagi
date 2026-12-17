@@ -1,0 +1,47 @@
+<svg width="900" height="150" viewBox="0 0 900 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="qBg" x1="0" y1="0" x2="900" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06080f"/>
+      <stop offset="50%" stop-color="#0b101d"/>
+      <stop offset="100%" stop-color="#131122"/>
+    </linearGradient>
+    <radialGradient id="spotSweep" cx="50%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#f5c518" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#f5c518" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="qClip">
+      <rect width="900" height="150" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#qClip)">
+    <rect width="900" height="150" rx="14" fill="url(#qBg)"/>
+
+    <!-- Moving Bat-Signal spotlight -->
+    <ellipse cx="450" cy="75" rx="220" ry="85" fill="url(#spotSweep)">
+      <animate attributeName="cx" values="220;680;220" dur="9s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- Batman watermark behind quote -->
+    <g transform="translate(450, 78) scale(1.1)">
+      <path d="M0 -42 C10 -42 14 -24 22 -24 C32 -24 44 -34 62 -46 C55 -20 74 -8 106 -14 C86 2 80 18 86 38 C64 20 42 22 28 38 C16 26 8 34 0 50 C-8 34 -16 26 -28 38 C-42 22 -64 20 -86 38 C-80 18 -86 2 -106 -14 C-74 -8 -55 -20 -62 -46 C-44 -34 -32 -24 -22 -24 C-14 -24 -10 -42 0 -42 Z" fill="#f5c518">
+        <animate attributeName="opacity" values="0.07;0.16;0.07" dur="4s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Corner HUD marks -->
+    <path d="M18 34 L18 18 L34 18" stroke="#f5c518" stroke-width="1.8" stroke-opacity="0.7"/>
+    <path d="M882 116 L882 132 L866 132" stroke="#e11d48" stroke-width="1.8" stroke-opacity="0.7"/>
+
+    <text x="450" y="42" text-anchor="middle" fill="#e11d48" font-family="Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="3">
+      WAYNE TECH // ENCRYPTED TRANSMISSION
+    </text>
+    <text x="450" y="82" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Roboto, sans-serif" font-size="19" font-weight="700">
+      "Why do we fall? So we can learn to pick ourselves up."
+    </text>
+    <text x="450" y="114" text-anchor="middle" fill="#f5c518" font-family="Consolas, monospace" font-size="12.5" letter-spacing="2">
+      — THE DARK KNIGHT  //  GOTHAM PROTOCOL
+    </text>
+  </g>
+  <rect width="900" height="150" rx="14" stroke="#f5c518" stroke-opacity="0.35" stroke-width="1.2"/>
+</svg>

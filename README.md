@@ -55,21 +55,26 @@
   <img src="./assets/batman-watermark.svg" alt="Batman Watermark Divider" width="100%" />
 </p>
 
-<h2 align="center">🦇 Batcomputer Telemetry</h2>
+<h2 align="center">🦇 WAYNE TECH // BATCOMPUTER TELEMETRY</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=Kiransindagi&bg_color=090b12&title_color=f5c518&icon_color=f5c518&text_color=e2e8f0&border_color=f5c518&hide_border=false&include_all_commits=true&count_private=true" height="170" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Kiransindagi&bg_color=090b12&title_color=f5c518&text_color=e2e8f0&border_color=f5c518&hide_border=false&include_all_commits=true&count_private=true&layout=compact" height="170" alt="Top Languages" />
+  <img src="https://github-readme-stats.shion.dev/api?username=Kiransindagi&bg_color=090b12&title_color=f5c518&icon_color=e11d48&text_color=e2e8f0&border_color=f5c518&hide_border=false&include_all_commits=true&count_private=true" height="175" alt="Batcomputer Stats" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Kiransindagi&bg_color=090b12&title_color=f5c518&text_color=e2e8f0&border_color=f5c518&hide_border=false&include_all_commits=true&count_private=true&layout=compact" height="175" alt="Combat Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Kiransindagi&background=090b12&border=f5c518&stroke=1e293b&ring=f5c518&fire=e11d48&currStreakNum=f5c518&sideNums=f5c518&currStreakLabel=f5c518&sideLabels=e2e8f0&dates=94a3b8&hide_border=false" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=Kiransindagi&background=090b12&border=f5c518&stroke=1e293b&ring=f5c518&fire=e11d48&currStreakNum=f5c518&sideNums=f5c518&currStreakLabel=e11d48&sideLabels=e2e8f0&dates=94a3b8&hide_border=false" alt="Night Patrol Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Kiransindagi&theme=onedark&no-frame=false&no-bg=true&margin-w=6&row=1" alt="GitHub Trophies" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kiransindagi&bg_color=090b12&color=f5c518&line=e11d48&point=f5c518&area=true&area_color=f5c518&hide_border=false&custom_title=GOTHAM%20NIGHT%20PATROL%20%2F%2F%20CONTRIBUTION%20PULSE" alt="Contribution Pulse" />
+</p>
+
+<h3 align="center">🏆 GOTHAM HONORS</h3>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Kiransindagi&theme=darkhub&no-frame=false&no-bg=true&margin-w=6&row=1" alt="Gotham Honors" />
 </p>
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=onedark" alt="Dev Quote" />
+  <img src="./assets/batman-quote.svg" alt="Wayne Tech Encrypted Transmission" width="100%" />
 </p>
