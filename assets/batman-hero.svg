@@ -1,56 +1,124 @@
-<svg width="900" height="260" viewBox="0 0 900 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="300" viewBox="0 0 900 300" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="gothamBg" x1="0" y1="0" x2="900" y2="260" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#05070b"/>
-      <stop offset="50%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#111827"/>
+    <linearGradient id="neoGotham" x1="0" y1="0" x2="900" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05060a"/>
+      <stop offset="55%" stop-color="#0b0f1c"/>
+      <stop offset="100%" stop-color="#141326"/>
     </linearGradient>
-    <radialGradient id="batSignal" cx="78%" cy="42%" r="38%">
-      <stop offset="0%" stop-color="#f5c518" stop-opacity="0.28"/>
-      <stop offset="55%" stop-color="#f5c518" stop-opacity="0.08"/>
+    <radialGradient id="animeMoon" cx="76%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#f5c518" stop-opacity="0.45"/>
+      <stop offset="45%" stop-color="#f59e0b" stop-opacity="0.15"/>
       <stop offset="100%" stop-color="#f5c518" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="goldLine" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#f5c518" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#f5c518" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#f5c518" stop-opacity="0"/>
+    <radialGradient id="crimsonGlow" cx="15%" cy="85%" r="40%">
+      <stop offset="0%" stop-color="#e11d48" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldNeon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f5c518"/>
+      <stop offset="65%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0.85"/>
     </linearGradient>
+    <clipPath id="frameClip">
+      <rect width="900" height="300" rx="16"/>
+    </clipPath>
   </defs>
 
-  <!-- Background -->
-  <rect width="900" height="260" rx="14" fill="url(#gothamBg)" stroke="#f5c518" stroke-opacity="0.35" stroke-width="1.5"/>
+  <g clip-path="url(#frameClip)">
+    <!-- Base frame -->
+    <rect width="900" height="300" rx="16" fill="url(#neoGotham)"/>
+    <rect width="900" height="300" rx="16" fill="url(#animeMoon)">
+      <animate attributeName="opacity" values="0.75;1;0.75" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <rect width="900" height="300" rx="16" fill="url(#crimsonGlow)"/>
 
-  <!-- Subtle Bat-Signal glow -->
-  <rect width="900" height="260" rx="14" fill="url(#batSignal)"/>
+    <!-- Animated anime rain streaks -->
+    <g stroke="#94a3b8" stroke-opacity="0.18" stroke-width="1">
+      <g>
+        <line x1="120" y1="-40" x2="95" y2="45"/>
+        <line x1="260" y1="-60" x2="230" y2="35"/>
+        <line x1="410" y1="-25" x2="385" y2="55"/>
+        <line x1="540" y1="-50" x2="510" y2="45"/>
+        <line x1="650" y1="-30" x2="620" y2="60"/>
+        <line x1="800" y1="-55" x2="770" y2="40"/>
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-90 360" dur="1.8s" repeatCount="indefinite"/>
+      </g>
+      <g>
+        <line x1="190" y1="-50" x2="165" y2="35"/>
+        <line x1="330" y1="-20" x2="305" y2="65"/>
+        <line x1="480" y1="-45" x2="455" y2="45"/>
+        <line x1="600" y1="-15" x2="575" y2="75"/>
+        <line x1="730" y1="-60" x2="700" y2="30"/>
+        <line x1="870" y1="-35" x2="845" y2="55"/>
+        <animateTransform attributeName="transform" type="translate" from="0 -80" to="-90 360" dur="2.2s" repeatCount="indefinite"/>
+      </g>
+    </g>
 
-  <!-- Gotham skyline silhouette -->
-  <path d="M0 260 L0 215 L28 215 L28 190 L52 190 L52 222 L76 222 L76 175 L108 175 L108 210 L132 210 L132 162 L156 162 L156 205 L188 205 L188 184 L218 184 L218 220 L250 220 L250 170 L282 170 L282 212 L320 212 L320 192 L352 192 L352 226 L400 226 L400 180 L430 180 L430 216 L475 216 L475 188 L512 188 L512 222 L560 222 L560 172 L595 172 L595 215 L635 215 L635 190 L670 190 L670 225 L715 225 L715 168 L752 168 L752 212 L795 212 L795 182 L832 182 L832 218 L868 218 L868 196 L900 196 L900 260 Z" fill="#040609" opacity="0.85"/>
+    <!-- Glowing anime moon / rotating HUD Bat-signal ring -->
+    <circle cx="685" cy="138" r="88" fill="#f5c518" fill-opacity="0.08" stroke="#f5c518" stroke-opacity="0.35" stroke-width="1.5">
+      <animate attributeName="r" values="86;91;86" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="685" cy="138" r="72" stroke="#f5c518" stroke-opacity="0.28" stroke-width="1.2" stroke-dasharray="8 6">
+      <animateTransform attributeName="transform" type="rotate" from="0 685 138" to="360 685 138" dur="24s" repeatCount="indefinite"/>
+    </circle>
 
-  <!-- Large Batman emblem watermark in background -->
-  <g transform="translate(700, 110) scale(1.18)" opacity="0.16">
-    <ellipse cx="0" cy="0" rx="125" ry="72" fill="#f5c518" opacity="0.22"/>
-    <path d="M0 -42 C10 -42 14 -24 22 -24 C32 -24 44 -34 62 -46 C55 -20 74 -8 106 -14 C86 2 80 18 86 38 C64 20 42 22 28 38 C16 26 8 34 0 50 C-8 34 -16 26 -28 38 C-42 22 -64 20 -86 38 C-80 18 -86 2 -106 -14 C-74 -8 -55 -20 -62 -46 C-44 -34 -32 -24 -22 -24 C-14 -24 -10 -42 0 -42 Z" fill="#f5c518"/>
+    <!-- Pulsing Batman emblem watermark inside the moon -->
+    <g transform="translate(685, 134) scale(0.95)">
+      <path d="M0 -42 C10 -42 14 -24 22 -24 C32 -24 44 -34 62 -46 C55 -20 74 -8 106 -14 C86 2 80 18 86 38 C64 20 42 22 28 38 C16 26 8 34 0 50 C-8 34 -16 26 -28 38 C-42 22 -64 20 -86 38 C-80 18 -86 2 -106 -14 C-74 -8 -55 -20 -62 -46 C-44 -34 -32 -24 -22 -24 C-14 -24 -10 -42 0 -42 Z" fill="#f5c518">
+        <animate attributeName="opacity" values="0.16;0.32;0.16" dur="3.5s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Anime-style Dark Knight cape & cowl silhouette -->
+    <path d="M585 300 L615 215 L648 182 L666 150 L674 126 L678 140 L692 140 L696 126 L704 150 L722 182 L768 222 L808 300 L745 300 L726 255 L702 300 L666 300 L645 260 L620 300 Z" fill="#040508" stroke="#f5c518" stroke-opacity="0.35" stroke-width="1.2"/>
+
+    <!-- Glowing anime eyes -->
+    <g>
+      <polygon points="676,155 683,157 678,160" fill="#f5c518"/>
+      <polygon points="694,155 687,157 692,160" fill="#f5c518"/>
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="2.2s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Gotham rooftop skyline -->
+    <path d="M0 300 L0 245 L36 245 L36 220 L68 220 L68 252 L104 252 L104 205 L142 205 L142 242 L180 242 L180 194 L216 194 L216 248 L260 248 L260 218 L296 218 L296 255 L350 255 L350 210 L392 210 L392 250 L448 250 L448 222 L496 222 L496 260 L560 260 L560 228 L595 228 L595 300 Z" fill="#040508" opacity="0.9"/>
+
+    <!-- Subtle anime HUD scanline -->
+    <rect x="0" y="0" width="900" height="2" fill="#f5c518" opacity="0.12">
+      <animate attributeName="y" values="0;300;0" dur="8s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Anime HUD Corner Brackets -->
+    <path d="M24 44 L24 24 L48 24" stroke="#f5c518" stroke-width="2" stroke-opacity="0.75"/>
+    <path d="M876 256 L876 276 L852 276" stroke="#f5c518" stroke-width="2" stroke-opacity="0.75"/>
+
+    <!-- Japanese & English Anime Title -->
+    <text x="46" y="64" fill="#e11d48" font-family="Segoe UI, Meiryo, sans-serif" font-size="13" font-weight="700" letter-spacing="3">
+      闇の騎士  //  NEO-GOTHAM AI LABS
+    </text>
+    <text x="46" y="114" fill="#f8fafc" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="900" letter-spacing="3">
+      KIRAN <tspan fill="#f5c518">SINDAGI</tspan>
+    </text>
+    <text x="48" y="148" fill="#cbd5e1" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="1.8">
+      AI &amp; ML ENGINEER  •  EXPLAINABLE SYSTEMS  •  GENAI ARCHITECT
+    </text>
+
+    <rect x="48" y="168" width="440" height="2.5" rx="1.25" fill="url(#goldNeon)">
+      <animate attributeName="width" values="400;460;400" dur="4s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="48" y="198" fill="#94a3b8" font-family="Consolas, Monaco, monospace" font-size="13">
+      "In the shadows of data, I build models that stand up to truth."
+    </text>
+
+    <!-- Sleek pill tags -->
+    <rect x="48" y="218" width="142" height="26" rx="13" fill="#111827" stroke="#f5c518" stroke-opacity="0.5"/>
+    <text x="119" y="235" text-anchor="middle" fill="#f5c518" font-family="Consolas, monospace" font-size="11.5" font-weight="700">PROMPTX BUILDER</text>
+
+    <rect x="200" y="218" width="166" height="26" rx="13" fill="#111827" stroke="#e11d48" stroke-opacity="0.55"/>
+    <text x="283" y="235" text-anchor="middle" fill="#fda4af" font-family="Consolas, monospace" font-size="11.5" font-weight="700">SIH 2024 FINALIST</text>
+
+    <rect x="376" y="218" width="152" height="26" rx="13" fill="#111827" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <text x="452" y="235" text-anchor="middle" fill="#7dd3fc" font-family="Consolas, monospace" font-size="11.5" font-weight="700">SHAP &amp; FAIRNESS</text>
   </g>
-
-  <!-- Foreground Crisp Bat Badge -->
-  <g transform="translate(76, 86) scale(0.32)">
-    <path d="M0 -42 C10 -42 14 -24 22 -24 C32 -24 44 -34 62 -46 C55 -20 74 -8 106 -14 C86 2 80 18 86 38 C64 20 42 22 28 38 C16 26 8 34 0 50 C-8 34 -16 26 -28 38 C-42 22 -64 20 -86 38 C-80 18 -86 2 -106 -14 C-74 -8 -55 -20 -62 -46 C-44 -34 -32 -24 -22 -24 C-14 -24 -10 -42 0 -42 Z" fill="#f5c518"/>
-  </g>
-
-  <!-- Typography -->
-  <text x="128" y="96" fill="#f5c518" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="3">
-    KIRAN SINDAGI
-  </text>
-  <text x="48" y="138" fill="#e6edf3" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="1.5">
-    AI &amp; ML ENGINEER  •  EXPLAINABLE SYSTEMS  •  GENAI BUILDER
-  </text>
-  <text x="48" y="170" fill="#9ca3af" font-family="Consolas, Monaco, monospace" font-size="13.5">
-    // "It's not who I am underneath, but what I build that defines me."
-  </text>
-
-  <!-- Gold accent bar -->
-  <rect x="48" y="192" width="460" height="2" fill="url(#goldLine)"/>
-  <text x="48" y="218" fill="#f5c518" font-family="Consolas, Monaco, monospace" font-size="12" opacity="0.9">
-    SIH 2024 NATIONAL FINALIST  |  PROMPTX  |  SHAP &amp; FAIRNESS AUDITS
-  </text>
+  <rect width="900" height="300" rx="16" stroke="#f5c518" stroke-opacity="0.45" stroke-width="1.5"/>
 </svg>

@@ -2,15 +2,19 @@
   <defs>
     <linearGradient id="dividerLine" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#f5c518" stop-opacity="0"/>
-      <stop offset="40%" stop-color="#f5c518" stop-opacity="0.7"/>
-      <stop offset="60%" stop-color="#f5c518" stop-opacity="0.7"/>
+      <stop offset="40%" stop-color="#f5c518" stop-opacity="0.75"/>
+      <stop offset="60%" stop-color="#f5c518" stop-opacity="0.75"/>
       <stop offset="100%" stop-color="#f5c518" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <rect width="900" height="90" rx="10" fill="#0d1117" fill-opacity="0.85"/>
   <rect x="40" y="44" width="820" height="1.5" fill="url(#dividerLine)"/>
-  <circle cx="450" cy="45" r="28" fill="#0d1117" stroke="#f5c518" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="450" cy="45" r="28" fill="#0d1117" stroke="#f5c518" stroke-opacity="0.55" stroke-width="1.5">
+    <animate attributeName="stroke-opacity" values="0.3;0.85;0.3" dur="3s" repeatCount="indefinite"/>
+  </circle>
   <g transform="translate(450, 45) scale(0.24)">
-    <path d="M0 -42 C10 -42 14 -24 22 -24 C32 -24 44 -34 62 -46 C55 -20 74 -8 106 -14 C86 2 80 18 86 38 C64 20 42 22 28 38 C16 26 8 34 0 50 C-8 34 -16 26 -28 38 C-42 22 -64 20 -86 38 C-80 18 -86 2 -106 -14 C-74 -8 -55 -20 -62 -46 C-44 -34 -32 -24 -22 -24 C-14 -24 -10 -42 0 -42 Z" fill="#f5c518"/>
+    <path d="M0 -42 C10 -42 14 -24 22 -24 C32 -24 44 -34 62 -46 C55 -20 74 -8 106 -14 C86 2 80 18 86 38 C64 20 42 22 28 38 C16 26 8 34 0 50 C-8 34 -16 26 -28 38 C-42 22 -64 20 -86 38 C-80 18 -86 2 -106 -14 C-74 -8 -55 -20 -62 -46 C-44 -34 -32 -24 -22 -24 C-14 -24 -10 -42 0 -42 Z" fill="#f5c518">
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite"/>
+    </path>
   </g>
 </svg>
