@@ -18,6 +18,17 @@
   <img src="./assets/batman-about.svg" alt="About Me — Batcave Dossier with Batman Watermark" width="100%" />
 </p>
 
+<h2 align="center">🚀 Featured Missions</h2>
+
+| Project | Domain | Highlights |
+| --- | --- | --- |
+| [**PromptX**](https://github.com/Kiransindagi/prompt_x) | GenAI / Desktop | Prompt engineering & AI workflow workbench (TypeScript / Tauri) |
+| [**BondGuard Pro**](https://github.com/Kiransindagi/bondguard_pro) | FinTech / ML | Credit & bond risk analytics platform (Python / Full-Stack) |
+| [**OpenAudit**](https://github.com/Kiransindagi/openaudit) | Explainable AI | Auditing & transparency tooling for ML systems |
+| [**Avian PAM**](https://github.com/Kiransindagi/avian-pam) | Acoustic AI / ML | Passive acoustic monitoring & classification pipeline (Python) |
+| [**Satellite Change Detection**](https://github.com/Kiransindagi/Satellite-Change-Detection-Pipeline) | Computer Vision | Geospatial temporal change detection pipeline (Python) |
+| [**AI Support CRM Pro**](https://github.com/Kiransindagi/AI-Support-CRM-Pro) | Full-Stack AI | AI-assisted customer support & CRM platform (TypeScript) |
+
 <p align="center">
   <img src="./assets/batman-watermark.svg" alt="Batman Watermark Divider" width="100%" />
 </p>
