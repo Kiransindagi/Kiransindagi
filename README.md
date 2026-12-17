@@ -67,12 +67,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kiransindagi&bg_color=090b12&color=f5c518&line=e11d48&point=f5c518&area=true&area_color=f5c518&hide_border=false&custom_title=GOTHAM%20NIGHT%20PATROL%20%2F%2F%20CONTRIBUTION%20PULSE" alt="Contribution Pulse" />
-</p>
-
-<h3 align="center">🏆 GOTHAM HONORS</h3>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Kiransindagi&theme=darkhub&no-frame=false&no-bg=true&margin-w=6&row=1" alt="Gotham Honors" />
+  <img src="./assets/batman-honors.svg" alt="Gotham Honors — Verified Missions" width="100%" />
 </p>
 
 <p align="center">
